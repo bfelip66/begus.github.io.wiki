@@ -31,6 +31,7 @@ La terra cultivable inclou aquells terrenys definits per la FAO com a afectats a
 Amb aquesta representació es veuen el nom dels països i la terra cultivable, la llegenda apareix automàticament, el nom del país quan fas clic a la icona. 
 
 **Resultat obtingut:** [https://public.flourish.studio/visualisation/9342815/](https://public.flourish.studio/visualisation/9342815/)
+**Resultat obtingut en R:** [file:///C:/Users/bfeli/OneDrive/Escritorio/Per%20fer%20el%20v%C3%ADdeo%20A5/Voronoi%20en%20R_arreglar/A5_Programacio_Bego_Felip.html](file:///C:/Users/bfeli/OneDrive/Escritorio/Per%20fer%20el%20v%C3%ADdeo%20A5/Voronoi%20en%20R_arreglar/A5_Programacio_Bego_Felip.html)
 
 ## Tècnica 3: Beeswarm plot
 
