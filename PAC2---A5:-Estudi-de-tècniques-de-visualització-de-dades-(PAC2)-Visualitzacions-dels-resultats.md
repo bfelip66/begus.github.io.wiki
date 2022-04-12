@@ -32,7 +32,7 @@ Amb aquesta representació es veuen el nom dels països i la terra cultivable, l
 
 **Resultat obtingut:** [https://public.flourish.studio/visualisation/9342815/](https://public.flourish.studio/visualisation/9342815/)
 
-**Resultat obtingut en R:** 
+**Resultat obtingut en R:** [file:///C:/Users/bfeli/Actividad%204%20i%205/R/Activitat%204/A5_Programacio_Bego_Felip.html](file:///C:/Users/bfeli/Actividad%204%20i%205/R/Activitat%204/A5_Programacio_Bego_Felip.html)
 
 ## Tècnica 3: Beeswarm plot
 
