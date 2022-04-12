@@ -13,4 +13,5 @@
 
 ## Tècnica 3: Beeswarm plot
 
-[Gross_Income.xls.xlsx](https://github.com/bfelip66/begus.github.io/files/8470974/Gross_Income.xls.xlsx)
+[Gross_Income.xlsx](https://github.com/bfelip66/begus.github.io/files/8471023/Gross_Income.xlsx)
+
