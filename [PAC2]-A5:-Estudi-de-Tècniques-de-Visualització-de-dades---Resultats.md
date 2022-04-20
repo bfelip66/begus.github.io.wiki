@@ -32,7 +32,7 @@ Amb aquesta representació es veuen el nom dels països i la terra cultivable, l
 
 **Resultat obtingut:** [https://public.flourish.studio/visualisation/9342815/](https://public.flourish.studio/visualisation/9342815/)
 
-**Resultat obtingut en R:** [https://rpubs.com/Begus/892707](https://rpubs.com/Begus/892707))
+**Resultat obtingut en R:** [https://rpubs.com/Begus/Voronoi](https://rpubs.com/Begus/Voronoi))
 
 ## Tècnica 3: Beeswarm plot
 
