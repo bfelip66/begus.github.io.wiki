@@ -6,10 +6,11 @@
 
 ## Tècnica 2: Voronoy diagram
 
-[Coordenades_del_mon.xls](https://github.com/bfelip66/begus.github.io/files/8519778/Coordenades_del_mon.xls)
+[Coordenades_del_mon.xls](https://github.com/bfelip66/begus.github.io/files/8525264/Coordenades_del_mon.xls)
 
 **Gràfic de Voronoi en R:**
-[Voronoi en R.zip](https://github.com/bfelip66/begus.github.io/files/8470991/Voronoi.en.R.zip)
+
+[https://rpubs.com/Begus/Voronoi](https://rpubs.com/Begus/Voronoi)
 
 ## Tècnica 3: Beeswarm plot
 
