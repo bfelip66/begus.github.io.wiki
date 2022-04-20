@@ -6,7 +6,7 @@
 
 ## Tècnica 2: Voronoy diagram
 
-[Coordenades del mon3.xls](https://github.com/bfelip66/begus.github.io/files/8470969/Coordenades.del.mon3.xls)
+[Coordenades_del_mon.xls](https://github.com/bfelip66/begus.github.io/files/8519778/Coordenades_del_mon.xls)
 
 **Gràfic de Voronoi en R:**
 [Voronoi en R.zip](https://github.com/bfelip66/begus.github.io/files/8470991/Voronoi.en.R.zip)
