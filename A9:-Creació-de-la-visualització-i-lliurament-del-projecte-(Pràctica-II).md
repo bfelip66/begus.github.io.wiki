@@ -19,6 +19,8 @@
 5. Elements interactius disponibles com a part de la visualització.
 6. Reflexió: què he après del conjunt de dades? Què he après de les tècniques utilitzades? Què m'hauria agradat fer i no podia?
 
-Codi publicat a GitHub, amb una llicència de codi obert.
-Inclou tots els fitxers necessaris per executar l’aplicació en un servidor web local. 
-URL de la pantalla de visualització inicial pública i sense registre.
+***
+
+* Codi publicat a GitHub, amb una llicència de codi obert.
+* Incloure tots els fitxers necessaris per executar l’aplicació en un servidor web local. 
+* URL de la pantalla de visualització inicial pública i sense registre.
