@@ -1,9 +1,9 @@
-## ** Projecte de visualització de dades (part II Práctica final)**
+## **Projecte de visualització de dades (part II Práctica final)**
 
 * Coneixement del camp.
 * Ús de diferents eines i tècniques basades en el conjunt de dades seleccionat i validat a la primera part de la pràctica. 
 
-## **Objectius de la pràctica: **
+## **Objectius de la pràctica:**
 
 1. Utilitzar diverses eines i avançades per a la creació de visualitzacions.
 2. Crear un projecte de visualització de dades amb una estructura, disseny i contingut professional.
