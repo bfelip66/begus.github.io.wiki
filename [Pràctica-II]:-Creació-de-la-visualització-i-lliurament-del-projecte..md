@@ -10,23 +10,16 @@ He separat el conjunt de dades per malalties cardiovasculars al món, a Europa i
 
 * Diagrames de barres.
 
-<!DOCTYPE html>
-<html lang="en" {IF CLASSES}class="classes"{/IF}>
-
-<head>
-
-  <meta charset="UTF-8">
-  <title>{Prova d’inserció de gràfic}</title>
-
-</head>
-
-<body>
-
-<iframe width="100%" height="394" frameborder="0" src="https://observablehq.com/embed/@bfelip66/mcardio2000_2020?cells=chart"></iframe>
-
-</body>
-
-</html>
+`<!DOCTYPE html>`
+`<html lang="es">`
+`<head>`
+`<meta charset="UTF-8">`
+`<title>Prova d’inserció de gràfic</title>`
+`</head>`
+`<body>`
+`<iframe width="100%" height="394" frameborder="0" src="https://observablehq.com/embed/@bfelip66/mcardio2000_2020?cells=chart"></iframe>`
+`</body>`
+`</html>`
 
 
 * Gràfic de línies.
