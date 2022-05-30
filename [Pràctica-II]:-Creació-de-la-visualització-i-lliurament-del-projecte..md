@@ -20,6 +20,8 @@ He separat el conjunt de dades per malalties cardiovasculars al món, a Europa i
 [Imatge realitzada amb Observable](https://observablehq.com/embed/@bfelip66/mcardio2000_2020?cells=chart)<br>
 <https://observablehq.com/embed/@bfelip66/mcardio2000_2020?cells=chart>
 
+[[https://observablehq.com/embed/@bfelip66/mcardio2000_2020?cells=chart]]
+
 * Gràfic de línies.
 * Arbres radials o dendogrames.
 * Barres jeràrquiques en moviment.
