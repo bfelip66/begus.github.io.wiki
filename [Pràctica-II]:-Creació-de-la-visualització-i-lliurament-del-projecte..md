@@ -10,7 +10,7 @@ He separat el conjunt de dades per malalties cardiovasculars al món, a Europa i
 
 * Diagrames de barres.
 * Gràfic de línies.
-* Arbres radials.
+* Arbres radials o dendogrames.
 * Barres jeràrquiques en moviment.
 
 ***
@@ -21,6 +21,7 @@ He separat el conjunt de dades per malalties cardiovasculars al món, a Europa i
 
 * Observablehq.com (llibreries D3)
 * Flourish
+* Infogram
 * Canva.com
 
 2. Crear un projecte de visualització de dades amb una estructura, disseny i contingut professional.
