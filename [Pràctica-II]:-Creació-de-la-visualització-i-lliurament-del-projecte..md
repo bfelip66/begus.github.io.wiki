@@ -1,4 +1,4 @@
-## **Projecte de visualització de dades (part II Práctica final)**
+``## **Projecte de visualització de dades (part II Práctica final)**
 
 El **conjunt de dades** que vaig seleccionar s’anomena “Indicadors personals clau de la malaltia cardíaca”, el nom està traduït de l’anglès, no es tracta d’un conjunt de dades mundial, sinó que està basat en un estudi als Estats Units d’Amèrica del Nord. La llicència del conjunt de dades és CC0: Public Domain i la freqüència d'actualització prevista és anual. Publico també el PDF que vaig entregar per la primera part de la Pràctica II de selecció de dades. Totes les dades que he utilitzat estan en Code.
 
@@ -10,8 +10,10 @@ He separat el conjunt de dades per malalties cardiovasculars al món, a Europa i
 
 * Diagrames de barres.
 
+<html>
 <iframe width="100%" height="394" frameborder="0"
 src="https://observablehq.com/embed/@bfelip66/mcardio2000_2020?cells=chart"></iframe>
+</html>
 
 * Gràfic de línies.
 * Arbres radials o dendogrames.
