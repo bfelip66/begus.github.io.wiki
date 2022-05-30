@@ -1,6 +1,6 @@
 ## **Projecte de visualització de dades (part II Práctica final)**
 
-* El conjunt de dades que vaig seleccionar s’anomena “Indicadors personals clau de la malaltia cardíaca”, el nom està traduït de l’anglès, no es tracta d’un conjunt de dades mundial, sinó que està basat en un estudi als Estats Units d’Amèrica del Nord. La llicència del conjunt de dades és CC0: Public Domain i la freqüència d'actualització prevista és anual. Publico també el PDF que vaig entregar per la primera part de la Pràctica II de selecció de dades.
+El conjunt de dades que vaig seleccionar s’anomena “Indicadors personals clau de la malaltia cardíaca”, el nom està traduït de l’anglès, no es tracta d’un conjunt de dades mundial, sinó que està basat en un estudi als Estats Units d’Amèrica del Nord. La llicència del conjunt de dades és CC0: Public Domain i la freqüència d'actualització prevista és anual. Publico també el PDF que vaig entregar per la primera part de la Pràctica II de selecció de dades.
 
 He afegit d'altres bases de dades referents a les malalties cardiovasculars extretes de la Organització Mundial de la Salut, i d’Eurostat, totes són dades obertes i amb llicència CC.
 
